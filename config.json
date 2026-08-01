@@ -1,0 +1,14 @@
+{
+    "obs": {
+        "host": "localhost",
+        "port": 4455,
+        "password": "123456"
+    },
+    "mouse_button": "mouse4",
+    "scene_mapping": {
+        "": "Record Active Window"
+    },
+    "fallback_scene": "Record Active Window",
+    "auto_create_scene": true,
+    "source_name": "\u7a97\u53e3\u91c7\u96c6"
+}
