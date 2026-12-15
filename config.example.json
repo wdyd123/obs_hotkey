@@ -2,7 +2,7 @@
     "obs": {
         "host": "localhost",
         "port": 4455,
-        "password": "123456"
+        "password": ""
     },
     "mouse_button": "mouse4",
     "scene_mapping": {
@@ -10,5 +10,5 @@
     },
     "fallback_scene": "Record Active Window",
     "auto_create_scene": true,
-    "source_name": "\u7a97\u53e3\u91c7\u96c6"
+    "source_name": "窗口采集"
 }
